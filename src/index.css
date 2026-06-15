@@ -1,0 +1,9 @@
+@import "tailwindcss";
+body{
+  font-family: sans-serif;
+  background: #0F0F0F;
+  color: white;
+}
+button{
+  cursor: pointer;
+}
